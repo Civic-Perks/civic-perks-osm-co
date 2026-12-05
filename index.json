@@ -1,0 +1,133 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "CO",
+  "name": "Colombia"
+ },
+ "at": "2026-12-05T11:46:12Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 176401,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 10892,
+   "bytes": 899748
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 11195,
+   "bytes": 899776
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 11247,
+   "bytes": 899726
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 11707,
+   "bytes": 899799
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 11952,
+   "bytes": 899765
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 12221,
+   "bytes": 899757
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 12129,
+   "bytes": 899758
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 11704,
+   "bytes": 899762
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 11253,
+   "bytes": 899763
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 11207,
+   "bytes": 899746
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 11085,
+   "bytes": 899778
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 10950,
+   "bytes": 899781
+  },
+  {
+   "file": "places/part-0013.json",
+   "count": 11236,
+   "bytes": 899761
+  },
+  {
+   "file": "places/part-0014.json",
+   "count": 10649,
+   "bytes": 899778
+  },
+  {
+   "file": "places/part-0015.json",
+   "count": 11074,
+   "bytes": 899752
+  },
+  {
+   "file": "places/part-0016.json",
+   "count": 5900,
+   "bytes": 472903
+  }
+ ],
+ "bytes": 13969353,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "count": 64326,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 12898,
+    "bytes": 899738
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 12753,
+    "bytes": 899782
+   },
+   {
+    "file": "cities/part-0003.json",
+    "count": 13233,
+    "bytes": 899747
+   },
+   {
+    "file": "cities/part-0004.json",
+    "count": 13200,
+    "bytes": 899750
+   },
+   {
+    "file": "cities/part-0005.json",
+    "count": 12242,
+    "bytes": 837904
+   }
+  ],
+  "bytes": 4436921,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+ },
+ "repository": "civic-perks-osm-co",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
