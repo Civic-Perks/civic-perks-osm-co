@@ -1,0 +1,25 @@
+{
+ "schema": "civic-perks.osm-places/cell/1../index/1",
+ "at": "2026-12-07T00:07:00.319Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "© OpenStreetMap contributors",
+ "counts": {
+  "cities": 0,
+  "placesRead": 0,
+  "places": 176401,
+  "cells": 30438,
+  "withoutKind": 0,
+  "droppedByCellCap": 0,
+  "countries": 1,
+  "placesFromCountries": 176401
+ },
+ "countries": [
+  "CO"
+ ],
+ "grid": "0.01 degrees; a file is named south,west,north,east",
+ "largestBytes": 79093,
+ "largestFile": "4.63,-74.07,4.64,-74.06.json",
+ "maxBytes": 1000000,
+ "merged": false
+}
