@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "CO",
+  "name": "Colombia"
+ },
+ "at": "2026-12-23T15:00:05Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 12228,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 8626,
+   "bytes": 899743,
+   "south": -4.2347,
+   "north": 4.7566
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 3602,
+   "bytes": 324825,
+   "south": 4.7566,
+   "north": 13.3809
+  }
+ ],
+ "bytes": 1224568,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 1413,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 1413,
+    "bytes": 302097
+   }
+  ],
+  "bytes": 302097,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":9.28,"west":-73.52,"north":9.29,"east":-73.51},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4183617698",9.28526,-73.51125,"","amenity/restaurant"],["way/905146937",9.28741,-73.51689,"Cementerio de San Roque","landuse/cemetery"]]}

@@ -4,131 +4,301 @@
   "iso": "CO",
   "name": "Colombia"
  },
- "at": "2026-12-05T11:46:12Z",
+ "at": "2026-12-23T15:00:05Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 176401,
+ "count": 400181,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 10892,
-   "bytes": 899748
+   "count": 11878,
+   "bytes": 899729,
+   "south": -4.2558,
+   "north": 1.2262
   },
   {
    "file": "places/part-0002.json",
-   "count": 11195,
-   "bytes": 899776
+   "count": 11724,
+   "bytes": 899740,
+   "south": 1.2262,
+   "north": 2.3922
   },
   {
    "file": "places/part-0003.json",
-   "count": 11247,
-   "bytes": 899726
+   "count": 12152,
+   "bytes": 899743,
+   "south": 2.3922,
+   "north": 3.1013
   },
   {
    "file": "places/part-0004.json",
-   "count": 11707,
-   "bytes": 899799
+   "count": 12306,
+   "bytes": 899743,
+   "south": 3.1013,
+   "north": 3.4613
   },
   {
    "file": "places/part-0005.json",
-   "count": 11952,
-   "bytes": 899765
+   "count": 12234,
+   "bytes": 899753,
+   "south": 3.4612,
+   "north": 3.9274
   },
   {
    "file": "places/part-0006.json",
-   "count": 12221,
-   "bytes": 899757
+   "count": 12452,
+   "bytes": 899758,
+   "south": 3.9273,
+   "north": 4.3398
   },
   {
    "file": "places/part-0007.json",
-   "count": 12129,
-   "bytes": 899758
+   "count": 12890,
+   "bytes": 899750,
+   "south": 4.3398,
+   "north": 4.5226
   },
   {
    "file": "places/part-0008.json",
-   "count": 11704,
-   "bytes": 899762
+   "count": 13186,
+   "bytes": 899754,
+   "south": 4.5225,
+   "north": 4.5609
   },
   {
    "file": "places/part-0009.json",
-   "count": 11253,
-   "bytes": 899763
+   "count": 13447,
+   "bytes": 899766,
+   "south": 4.5608,
+   "north": 4.5852
   },
   {
    "file": "places/part-0010.json",
-   "count": 11207,
-   "bytes": 899746
+   "count": 13022,
+   "bytes": 899748,
+   "south": 4.5851,
+   "north": 4.606
   },
   {
    "file": "places/part-0011.json",
-   "count": 11085,
-   "bytes": 899778
+   "count": 13001,
+   "bytes": 899726,
+   "south": 4.6059,
+   "north": 4.628
   },
   {
    "file": "places/part-0012.json",
-   "count": 10950,
-   "bytes": 899781
+   "count": 12537,
+   "bytes": 899736,
+   "south": 4.628,
+   "north": 4.6542
   },
   {
    "file": "places/part-0013.json",
-   "count": 11236,
-   "bytes": 899761
+   "count": 12589,
+   "bytes": 899752,
+   "south": 4.6541,
+   "north": 4.6854
   },
   {
    "file": "places/part-0014.json",
-   "count": 10649,
-   "bytes": 899778
+   "count": 12810,
+   "bytes": 899787,
+   "south": 4.6853,
+   "north": 4.714
   },
   {
    "file": "places/part-0015.json",
-   "count": 11074,
-   "bytes": 899752
+   "count": 12718,
+   "bytes": 899768,
+   "south": 4.7139,
+   "north": 4.7511
   },
   {
    "file": "places/part-0016.json",
-   "count": 5900,
-   "bytes": 472903
+   "count": 13509,
+   "bytes": 899737,
+   "south": 4.751,
+   "north": 4.8145
+  },
+  {
+   "file": "places/part-0017.json",
+   "count": 12713,
+   "bytes": 899752,
+   "south": 4.8144,
+   "north": 5.0315
+  },
+  {
+   "file": "places/part-0018.json",
+   "count": 12495,
+   "bytes": 899758,
+   "south": 5.0314,
+   "north": 5.3436
+  },
+  {
+   "file": "places/part-0019.json",
+   "count": 12317,
+   "bytes": 899796,
+   "south": 5.3435,
+   "north": 5.6827
+  },
+  {
+   "file": "places/part-0020.json",
+   "count": 12103,
+   "bytes": 899750,
+   "south": 5.6826,
+   "north": 5.9973
+  },
+  {
+   "file": "places/part-0021.json",
+   "count": 12075,
+   "bytes": 899758,
+   "south": 5.9973,
+   "north": 6.1753
+  },
+  {
+   "file": "places/part-0022.json",
+   "count": 12287,
+   "bytes": 899747,
+   "south": 6.1752,
+   "north": 6.2509
+  },
+  {
+   "file": "places/part-0023.json",
+   "count": 12143,
+   "bytes": 899786,
+   "south": 6.2508,
+   "north": 6.3449
+  },
+  {
+   "file": "places/part-0024.json",
+   "count": 12067,
+   "bytes": 899749,
+   "south": 6.3449,
+   "north": 6.7317
+  },
+  {
+   "file": "places/part-0025.json",
+   "count": 11871,
+   "bytes": 899785,
+   "south": 6.7317,
+   "north": 7.0822
+  },
+  {
+   "file": "places/part-0026.json",
+   "count": 11996,
+   "bytes": 899831,
+   "south": 7.0821,
+   "north": 7.8375
+  },
+  {
+   "file": "places/part-0027.json",
+   "count": 12439,
+   "bytes": 899752,
+   "south": 7.8374,
+   "north": 8.0955
+  },
+  {
+   "file": "places/part-0028.json",
+   "count": 11498,
+   "bytes": 899771,
+   "south": 8.0954,
+   "north": 8.9912
+  },
+  {
+   "file": "places/part-0029.json",
+   "count": 11682,
+   "bytes": 899733,
+   "south": 8.9911,
+   "north": 10.3913
+  },
+  {
+   "file": "places/part-0030.json",
+   "count": 12900,
+   "bytes": 899728,
+   "south": 10.3912,
+   "north": 10.4724
+  },
+  {
+   "file": "places/part-0031.json",
+   "count": 12514,
+   "bytes": 899741,
+   "south": 10.4723,
+   "north": 10.997
+  },
+  {
+   "file": "places/part-0032.json",
+   "count": 12202,
+   "bytes": 899754,
+   "south": 10.9969,
+   "north": 11.7119
+  },
+  {
+   "file": "places/part-0033.json",
+   "count": 2424,
+   "bytes": 176559,
+   "south": 11.7119,
+   "north": 16.0579
   }
  ],
- "bytes": 13969353,
+ "bytes": 28968740,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
-  "count": 64326,
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 64329,
   "parts": [
    {
     "file": "cities/part-0001.json",
-    "count": 12898,
-    "bytes": 899738
+    "count": 12899,
+    "bytes": 899764,
+    "south": -4.2357,
+    "north": 3.48
    },
    {
     "file": "cities/part-0002.json",
     "count": 12753,
-    "bytes": 899782
+    "bytes": 899779,
+    "south": 3.48,
+    "north": 4.8744
    },
    {
     "file": "cities/part-0003.json",
     "count": 13233,
-    "bytes": 899747
+    "bytes": 899759,
+    "south": 4.8746,
+    "north": 6.4314
    },
    {
     "file": "cities/part-0004.json",
-    "count": 13200,
-    "bytes": 899750
+    "count": 13199,
+    "bytes": 899755,
+    "south": 6.4314,
+    "north": 8.5571
    },
    {
     "file": "cities/part-0005.json",
-    "count": 12242,
-    "bytes": 837904
+    "count": 12245,
+    "bytes": 838256,
+    "south": 8.5571,
+    "north": 15.7667
    }
   ],
-  "bytes": 4436921,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 4437313
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T15:00:05Z",
+  "count": 12228,
+  "routes": 1413,
+  "parts": 2,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-co",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 30438
+ "cells": 55793
 }

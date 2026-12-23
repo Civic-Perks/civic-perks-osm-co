@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":11.27,"west":-73.18,"north":11.28,"east":-73.17},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8599878647",11.27128,-73.1798,"","amenity/sanitary_dump_station"],["way/926787828",11.27141,-73.17935,"","leisure/park"]]}

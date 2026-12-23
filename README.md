@@ -4,8 +4,9 @@ The named places and the cities of **Colombia** (CO), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 176,401 places in 16 part(s) of this repository
-- 64,326 cities, towns, villages and hamlets in 5 file(s) under `cities/`
+- 400,181 places in 33 part(s) of this repository
+- 64,329 cities, towns, villages and hamlets in 5 file(s) under `cities/`
+- 12,228 transport stops and 1,413 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **77 cities**, **1,099 towns** and 63,150 smaller settlements, 64,326 rows in all:
+The cities and towns this repository names — **77 cities**, **1,099 towns** and 63,153 smaller settlements, 64,329 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -25,7 +26,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Arauca | city | 7.0852 | -70.7578 |
 | Armenia | city | 4.5363 | -75.6724 |
 | Baranoa | city | 10.7935 | -74.9152 |
-| BARANOA | city | 10.7977 | -74.9153 |
+| BARANOA | city | 10.7941 | -74.9132 |
 | Barrancabermeja | city | 7.0673 | -73.8526 |
 | Barranquilla | city | 10.9939 | -74.7926 |
 | Bello | city | 6.3350 | -75.5583 |
@@ -67,7 +68,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Pasto | city | 1.2140 | -77.2785 |
 | Pereira | city | 4.8143 | -75.6947 |
 | Pitalito | city | 1.8447 | -76.0457 |
-| Pitalito | city | 1.8541 | -76.0541 |
+| Pitalito | city | 1.8508 | -76.0610 |
 | Pivijay | city | 10.4654 | -74.6170 |
 | Plato | city | 9.7904 | -74.7820 |
 | Popayán | city | 2.4422 | -76.6072 |
@@ -85,7 +86,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Santa Rosa del Sur | city | 7.9635 | -74.0506 |
 | Santiago de Tolú | city | 9.5241 | -75.5842 |
 | Sincelejo | city | 9.2973 | -75.3927 |
-| Soacha | city | 4.5827 | -74.2118 |
+| Soacha | city | 4.5829 | -74.2122 |
 | Sogamoso | city | 5.7148 | -72.9279 |
 | Tibú | city | 8.6371 | -72.7345 |
 | Tierralta | city | 8.1718 | -76.0601 |
@@ -100,7 +101,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Abriaquí | town | 6.6319 | -76.0645 |
 | Acacías | town | 3.9887 | -73.7674 |
 | Acandí | town | 8.5115 | -77.2791 |
-| Acevedo | town | 1.8049 | -75.8894 |
+| Acevedo | town | 1.8049 | -75.8898 |
 | Acevedo | town | 1.8066 | -75.8897 |
 | Achí | town | 8.5690 | -74.5558 |
 | Agrado | town | 2.2581 | -75.7712 |
@@ -117,11 +118,11 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Aldana | town | 0.8822 | -77.7003 |
 | Alejandría | town | 6.3769 | -75.1412 |
 | Algarrobo | town | 10.1914 | -74.0618 |
-| Algeciras | town | 2.5204 | -75.3157 |
+| Algeciras | town | 2.5212 | -75.3151 |
 | Algeciras | town | 2.5247 | -75.3167 |
 | Almaguer | town | 1.9143 | -76.8548 |
 | Almeida | town | 4.9712 | -73.3788 |
-| Altamira | town | 2.0632 | -75.7899 |
+| Altamira | town | 2.0636 | -75.7884 |
 | Altamira | town | 2.0644 | -75.7874 |
 | Altos del Rosario | town | 8.7921 | -74.1640 |
 | Alvarado | town | 4.5672 | -74.9538 |
@@ -158,6 +159,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Argelia | town | 5.7311 | -75.1428 |
 | Arjona | town | 10.2535 | -75.3427 |
 | Armenia | town | 6.1562 | -75.7870 |
+| Armero | town | 5.0300 | -74.8836 |
 | Arroyo Grande | town | 10.6560 | -75.3480 |
 | Arroyohondo | town | 10.2512 | -75.0190 |
 | Astrea | town | 9.4962 | -73.9756 |
@@ -165,14 +167,14 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Ayapel | town | 8.3117 | -75.1445 |
 | Bahía Solano | town | 6.2246 | -77.4034 |
 | Balboa | town | 2.0421 | -77.2158 |
-| Baraya | town | 3.1522 | -75.0556 |
+| Baraya | town | 3.1522 | -75.0548 |
 | Baraya | town | 3.1523 | -75.0527 |
 | Barbacoas | town | 1.6741 | -78.1365 |
 | Barbosa | town | 5.9326 | -73.6124 |
 | Barbosa | town | 6.4370 | -75.3314 |
 | Barcelona | town | 4.4274 | -75.7187 |
-| Barichara | town | 6.6357 | -73.2204 |
-| Barranca de Upía | town | 4.5678 | -72.9642 |
+| Barichara | town | 6.6353 | -73.2225 |
+| Barranca de Upía | town | 4.5670 | -72.9638 |
 | Barranca de Upía | town | 4.5680 | -72.9651 |
 | Barrancas | town | 10.9542 | -72.7889 |
 | Barranco de Loba | town | 8.9444 | -74.1058 |
@@ -195,15 +197,15 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Betulia | town | 6.9006 | -73.2836 |
 | Bituima | town | 4.8721 | -74.5392 |
 | Bocachica | town | 10.3236 | -75.5811 |
-| Bocas de Curundó | town | 5.1340 | -76.9912 |
+| Bocas de Curundó | town | 5.1344 | -76.9909 |
 | Bocas de Satinga | town | 2.3485 | -78.3267 |
 | Bochalema | town | 7.6124 | -72.6471 |
 | Bojacá | town | 4.7325 | -74.3417 |
 | Bolívar | town | 1.8368 | -76.9666 |
 | Bolívar | town | 5.9900 | -73.7706 |
 | Boyacá | town | 5.4545 | -73.3615 |
-| Briceño | town | 5.6907 | -73.9235 |
 | Briceño | town | 5.6909 | -73.9235 |
+| Briceño | town | 5.6910 | -73.9234 |
 | Briceño | town | 7.1105 | -75.5516 |
 | Bruselas | town | 1.7766 | -76.1743 |
 | Bucarasica | town | 8.0395 | -72.8670 |
@@ -218,10 +220,10 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Busbanzá | town | 5.8308 | -72.8839 |
 | Busbanzá | town | 5.8308 | -72.8841 |
 | Caballococha | town | -3.9068 | -70.5152 |
-| Cabecera Corregimental El Diviso | town | 2.3093 | -77.2578 |
+| Cabecera Corregimental El Diviso | town | 2.3092 | -77.2578 |
 | Cabrera | town | 3.9852 | -74.4843 |
 | Cabrera | town | 6.5934 | -73.2464 |
-| Cabrera | town | 9.3445 | -74.4249 |
+| Cabrera | town | 9.3434 | -74.4252 |
 | Cabuyaro | town | 4.2888 | -72.7899 |
 | Cachipay | town | 4.7311 | -74.4368 |
 | Caicedo | town | 6.4059 | -75.9826 |
@@ -241,7 +243,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Campamento | town | 6.9791 | -75.2964 |
 | Campo de la Cruz | town | 10.3801 | -74.8811 |
 | Campoalegre | town | 2.6851 | -75.3263 |
-| Campoalegre | town | 2.6854 | -75.3268 |
+| Campoalegre | town | 2.6905 | -75.3254 |
 | Campohermoso | town | 5.0315 | -73.1044 |
 | Canalete | town | 8.7859 | -76.2400 |
 | Candelaria | town | 3.4091 | -76.3474 |
@@ -251,7 +253,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Capitanejo | town | 6.5292 | -72.6983 |
 | Caracolí | town | 6.4093 | -74.7567 |
 | Caramanta | town | 5.5487 | -75.6444 |
-| Carcasi | town | 6.6281 | -72.6266 |
+| Carcasi | town | 6.6281 | -72.6264 |
 | Carcasí | town | 6.6273 | -72.6261 |
 | Carepa | town | 7.7585 | -76.6532 |
 | Carlosama | town | 0.8639 | -77.7271 |
@@ -260,13 +262,13 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Cartagena del Chairá | town | 1.3345 | -74.8414 |
 | Carurú | town | 1.0155 | -71.2961 |
 | Casabianca | town | 5.0796 | -75.1209 |
-| Casco Urbano | town | 5.8749 | -72.9826 |
-| Caserio Paraiso Viejo | town | 2.6126 | -75.2091 |
+| Casco Urbano | town | 5.8754 | -72.9819 |
+| Caserio Paraiso Viejo | town | 2.6118 | -75.2093 |
 | Castilla la Nueva | town | 3.8275 | -73.6893 |
 | Cañasgordas | town | 6.7520 | -76.0262 |
 | Caño del Oro | town | 10.3429 | -75.5453 |
 | Cepitá | town | 6.7531 | -72.9734 |
-| Cepitá | town | 6.7534 | -72.9733 |
+| Cepitá | town | 6.7535 | -72.9733 |
 | Cereté | town | 8.8852 | -75.7922 |
 | Cerinza | town | 5.9559 | -72.9479 |
 | Cerrito | town | 6.8436 | -72.6940 |
@@ -275,7 +277,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Chaguaní | town | 4.9497 | -74.5948 |
 | Chalán | town | 9.5424 | -75.3130 |
 | Chaparral | town | 3.7246 | -75.4852 |
-| Charalá | town | 6.2863 | -73.1466 |
+| Charalá | town | 6.2858 | -73.1463 |
 | Charalá | town | 6.2882 | -73.1483 |
 | Charta | town | 7.2808 | -72.9682 |
 | Chibolo | town | 10.0269 | -74.6208 |
@@ -289,8 +291,8 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Chipatá | town | 6.0625 | -73.6372 |
 | Chiquinquirá | town | 5.6235 | -73.8209 |
 | Chiriguaná | town | 9.3636 | -73.6017 |
+| Chiscas | town | 6.5530 | -72.5001 |
 | Chiscas | town | 6.5535 | -72.5004 |
-| Chiscas | town | 6.5537 | -72.5002 |
 | Chita | town | 6.1872 | -72.4729 |
 | Chitagá | town | 7.1382 | -72.6648 |
 | Chitaraque | town | 6.0280 | -73.4469 |
@@ -304,7 +306,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Circasia | town | 4.6201 | -75.6348 |
 | Cisneros | town | 6.5382 | -75.0871 |
 | Ciudad Bolívar | town | 5.8500 | -76.0209 |
-| Ciudad de Tocancipá | town | 4.9622 | -73.9160 |
+| Ciudad de Tocancipá | town | 4.9630 | -73.9228 |
 | Ciénaga de Oro | town | 8.8747 | -75.6210 |
 | Ciénega | town | 5.4097 | -73.2955 |
 | Clemencia | town | 10.5684 | -75.3251 |
@@ -319,7 +321,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Concordia | town | 6.0458 | -75.9074 |
 | Concordia | town | 10.2588 | -74.8341 |
 | Condoto | town | 5.0922 | -76.6514 |
-| Confines | town | 6.3560 | -73.2410 |
+| Confines | town | 6.3560 | -73.2409 |
 | Consacá | town | 1.2083 | -77.4656 |
 | Contadero | town | 0.9083 | -77.5474 |
 | Contratación | town | 6.2907 | -73.4746 |
@@ -330,16 +332,16 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Coromoro | town | 6.2947 | -73.0412 |
 | Coromoro | town | 6.2956 | -73.0407 |
 | Corrales | town | 5.8298 | -72.8439 |
-| Corregimiento de Cincelada | town | 6.2394 | -73.0782 |
-| CORREGIMIENTO DE LA MELVA | town | 4.2493 | -75.8874 |
-| Corregimiento de Pangote | town | 6.7687 | -72.7845 |
-| Corregimiento El Mango | town | 2.3324 | -77.2345 |
+| Corregimiento de Cincelada | town | 6.2393 | -73.0781 |
+| CORREGIMIENTO DE LA MELVA | town | 4.2494 | -75.8874 |
+| Corregimiento de Pangote | town | 6.7688 | -72.7845 |
+| Corregimiento El Mango | town | 2.3327 | -77.2343 |
 | Cota | town | 4.8084 | -74.1037 |
 | Cotorra | town | 9.0401 | -75.7864 |
 | Covarachía | town | 6.5009 | -72.7383 |
 | Coveñas | town | 9.4018 | -75.6787 |
 | Cravo Norte | town | 6.2992 | -70.2065 |
-| Cuadrante 13-11 | town | 3.7104 | -73.2422 |
+| Cuadrante 13-11 | town | 3.7113 | -73.2424 |
 | Cubarral | town | 3.7943 | -73.8390 |
 | Cubará | town | 7.0020 | -72.1089 |
 | Cucaita | town | 5.5431 | -73.4548 |
@@ -400,7 +402,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | El Piñón | town | 10.4043 | -74.8243 |
 | El Plateado | town | 2.4646 | -77.2404 |
 | El Playón | town | 7.4709 | -73.2033 |
-| el porvenir | town | 5.9954 | -73.9798 |
+| el porvenir | town | 5.9953 | -73.9793 |
 | El Remolino | town | 1.6753 | -77.3305 |
 | El Retiro | town | 6.0573 | -75.5026 |
 | El Retorno | town | 2.3305 | -72.6264 |
@@ -416,10 +418,10 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | El Zulia | town | 7.9312 | -72.6011 |
 | El Águila | town | 4.9078 | -76.0422 |
 | Elías | town | 2.0136 | -75.9392 |
+| Encino | town | 6.1378 | -73.0985 |
 | Encino | town | 6.1378 | -73.0988 |
-| Encino | town | 6.1380 | -73.0986 |
 | Enciso | town | 6.6682 | -72.6993 |
-| Enciso | town | 6.6686 | -72.6991 |
+| Enciso | town | 6.6683 | -72.6993 |
 | Entrerríos | town | 6.5674 | -75.5171 |
 | Envigado | town | 6.1701 | -75.5874 |
 | Facatativá | town | 4.8097 | -74.3542 |
@@ -443,7 +445,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Fuente de Oro | town | 3.4640 | -73.6214 |
 | Funes | town | 0.9987 | -77.4485 |
 | Funza | town | 4.7177 | -74.2031 |
-| Fusagasugá | town | 4.3449 | -74.3674 |
+| Fusagasugá | town | 4.3445 | -74.3698 |
 | Fómeque | town | 4.4871 | -73.8935 |
 | Fúquene | town | 5.4044 | -73.7961 |
 | Gachalá | town | 4.6924 | -73.5211 |
@@ -491,7 +493,6 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Guatavita | town | 4.9344 | -73.8353 |
 | Guateque | town | 5.0063 | -73.4731 |
 | Guavatá | town | 5.9543 | -73.6998 |
-| Guayabal | town | 5.0301 | -74.8835 |
 | Guayabal de Síquima | town | 4.8783 | -74.4676 |
 | Guayabetal | town | 4.2163 | -73.8154 |
 | Guayatá | town | 4.9648 | -73.4907 |
@@ -505,15 +506,15 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Hacarí | town | 8.3209 | -73.1453 |
 | Hatillo de Loba | town | 8.9566 | -74.0770 |
 | Hato | town | 6.5426 | -73.3078 |
-| Hato | town | 6.5436 | -73.3083 |
+| Hato | town | 6.5436 | -73.3087 |
 | Hato Corozal | town | 6.1535 | -71.7686 |
 | Hatonuevo | town | 11.0676 | -72.7601 |
 | Heliconia | town | 6.2076 | -75.7340 |
 | Herrán | town | 7.5069 | -72.4832 |
 | Herveo | town | 5.0801 | -75.1762 |
 | Hispania | town | 5.7995 | -75.9074 |
+| Hobo | town | 2.5807 | -75.4474 |
 | Hobo | town | 2.5811 | -75.4495 |
-| Hobo | town | 2.5824 | -75.4496 |
 | Icononzo | town | 4.1776 | -74.5331 |
 | Iles | town | 0.9698 | -77.5202 |
 | Imués | town | 1.0555 | -77.4958 |
@@ -521,7 +522,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Ipiales | town | 0.8236 | -77.6349 |
 | Isla Ratón | town | 5.0694 | -67.8130 |
 | Isnos | town | 1.9301 | -76.2150 |
-| Isnos Huila | town | 1.9292 | -76.2173 |
+| Isnos Huila | town | 1.9287 | -76.2171 |
 | Istmina | town | 5.1593 | -76.6855 |
 | Itagüí | town | 6.1724 | -75.6093 |
 | Ituango | town | 7.1723 | -75.7641 |
@@ -542,7 +543,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | La Belleza | town | 5.8588 | -73.9658 |
 | La Calera | town | 4.7236 | -73.9689 |
 | La Capilla | town | 5.0958 | -73.4447 |
-| La Castellana | town | 0.9315 | -76.7034 |
+| La Castellana | town | 0.9315 | -76.7035 |
 | La Ceja | town | 6.0309 | -75.4316 |
 | La Chorrera | town | -1.4420 | -72.7889 |
 | La Cruz | town | 1.6003 | -76.9712 |
@@ -562,7 +563,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | La Merced | town | 5.3991 | -75.5478 |
 | La Mesa | town | 4.6323 | -74.4634 |
 | La Montañita | town | 1.4817 | -75.4356 |
-| La Mulata | town | 7.9750 | -72.4349 |
+| La Mulata | town | 7.9749 | -72.4355 |
 | La Mulata | town | 7.9775 | -72.4371 |
 | La Palma | town | 5.3606 | -74.3905 |
 | La Paz | town | 6.1786 | -73.5896 |
@@ -576,7 +577,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | La Playa de Belén | town | 8.2137 | -73.2382 |
 | La Primavera | town | 5.4905 | -70.4098 |
 | La Punta | town | 4.7960 | -74.2071 |
-| La Rinconada | town | 9.2323 | -74.4981 |
+| La Rinconada | town | 9.2326 | -74.4985 |
 | La Salina | town | 6.1285 | -72.3342 |
 | La Sierra | town | 2.1764 | -76.7635 |
 | La Tebaida | town | 4.4512 | -75.7887 |
@@ -589,7 +590,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | La Unión Peneya | town | 1.2804 | -75.2044 |
 | La Uvita | town | 6.3181 | -72.5603 |
 | La Vega | town | 2.0014 | -76.7773 |
-| La Vega | town | 4.9972 | -74.3373 |
+| La Vega | town | 4.9972 | -74.3375 |
 | La Vega | town | 4.9997 | -74.3395 |
 | La Victoria | town | 4.5232 | -76.0358 |
 | La Victoria | town | 5.5235 | -74.2347 |
@@ -602,12 +603,12 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Leiva | town | 1.9356 | -77.3068 |
 | Lejanías | town | 3.5265 | -74.0226 |
 | Lenguazaque | town | 5.3072 | -73.7141 |
-| Leticia | town | -4.2062 | -69.9391 |
+| Leticia | town | -4.2099 | -69.9380 |
 | Libertad | town | 9.8971 | -75.5737 |
 | Liborina | town | 6.6781 | -75.8112 |
 | Linares | town | 1.3517 | -77.5235 |
 | Llorente | town | 1.3917 | -78.5218 |
-| Loma de Simon | town | 9.2265 | -74.4641 |
+| Loma de Simon | town | 9.2264 | -74.4640 |
 | Lorica | town | 9.2395 | -75.8140 |
 | Los Córdobas | town | 8.8941 | -76.3553 |
 | Los Palmitos | town | 9.3805 | -75.2681 |
@@ -615,7 +616,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Los Santos | town | 6.7559 | -73.1018 |
 | Lourdes | town | 7.9444 | -72.8335 |
 | Luruaco | town | 10.6104 | -75.1428 |
-| Luruaco | town | 10.6111 | -75.1424 |
+| Luruaco | town | 10.6109 | -75.1422 |
 | Lérida | town | 4.8610 | -74.9109 |
 | Líbano | town | 4.9229 | -75.0648 |
 | López de Micay | town | 2.8476 | -77.2478 |
@@ -637,7 +638,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Mapiripán | town | 2.8934 | -72.1320 |
 | Mariangola | town | 10.1824 | -73.5866 |
 | Marinilla | town | 6.1736 | -75.3346 |
-| Maripí | town | 5.5508 | -74.0035 |
+| Maripí | town | 5.5504 | -74.0034 |
 | Mariquita | town | 5.1974 | -74.8940 |
 | Marmato | town | 5.4754 | -75.5988 |
 | Maroa | town | 2.7178 | -67.5585 |
@@ -658,9 +659,9 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Miranda | town | 3.2511 | -76.2292 |
 | Mistrató | town | 5.2958 | -75.8826 |
 | Mocoa | town | 1.1466 | -76.6482 |
-| Mogotes | town | 6.4761 | -72.9706 |
+| Mogotes | town | 6.4771 | -72.9707 |
 | Molagavita | town | 6.6737 | -72.8091 |
-| Molagavita | town | 6.6743 | -72.8090 |
+| Molagavita | town | 6.6741 | -72.8093 |
 | Momil | town | 9.2378 | -75.6764 |
 | Mongua | town | 5.7553 | -72.7983 |
 | Monguí | town | 5.7222 | -72.8494 |
@@ -677,8 +678,8 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Mosquera | town | 4.7002 | -74.2385 |
 | Motavita | town | 5.5763 | -73.3674 |
 | Moñitos | town | 9.2460 | -76.1316 |
-| MUNICIPIO DE BELEN NARIÑO | town | 1.5961 | -77.0166 |
-| Municipio de El Playon | town | 7.4711 | -73.2025 |
+| MUNICIPIO DE BELEN NARIÑO | town | 1.5958 | -77.0164 |
+| Municipio de El Playon | town | 7.4707 | -73.2028 |
 | Murillo | town | 4.8746 | -75.1711 |
 | Murindó | town | 6.9782 | -76.8192 |
 | Musichi | town | 11.7277 | -72.5466 |
@@ -708,8 +709,8 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Oiba | town | 6.2642 | -73.2988 |
 | Oicatá | town | 5.5944 | -73.3081 |
 | Olaya | town | 6.6282 | -75.8123 |
-| Onzaga | town | 6.3438 | -72.8163 |
 | Onzaga | town | 6.3439 | -72.8166 |
+| Onzaga | town | 6.3441 | -72.8164 |
 | Oporapa | town | 2.0236 | -75.9951 |
 | Orito | town | 0.6686 | -76.8749 |
 | Orocué | town | 4.7895 | -71.3406 |
@@ -718,7 +719,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Otanche | town | 5.6600 | -74.1817 |
 | Ovejas | town | 9.5267 | -75.2294 |
 | Pachavita | town | 5.1405 | -73.3982 |
-| Pacho | town | 5.1297 | -74.1590 |
+| Pacho | town | 5.1291 | -74.1590 |
 | Pacho | town | 5.1302 | -74.1583 |
 | Paicol | town | 2.4487 | -75.7747 |
 | Pailitas | town | 8.9590 | -73.6217 |
@@ -736,11 +737,11 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Palocabildo | town | 5.1220 | -75.0222 |
 | Pandi | town | 4.1922 | -74.4860 |
 | Panqueba | town | 6.4427 | -72.4590 |
-| Paraiso Nuevo | town | 2.6068 | -75.2152 |
+| Paraiso Nuevo | town | 2.6067 | -75.2149 |
 | Paratebueno | town | 4.3765 | -73.2125 |
 | Pasacaballos | town | 10.2860 | -75.5182 |
 | Pasca | town | 4.3078 | -74.3002 |
-| Pauna | town | 5.6567 | -73.9788 |
+| Pauna | town | 5.6565 | -73.9789 |
 | Pauna | town | 5.6574 | -73.9789 |
 | Paya | town | 5.6250 | -72.4234 |
 | Paz de Ariporo | town | 5.8815 | -71.8929 |
@@ -752,7 +753,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Pesca | town | 5.5583 | -73.0515 |
 | Peñoncito | town | 9.2746 | -74.4662 |
 | Piamonte | town | 1.1185 | -76.3265 |
-| Pichinde | town | 3.4379 | -76.6153 |
+| Pichinde | town | 3.4382 | -76.6154 |
 | Pichindé | town | 3.4377 | -76.6151 |
 | Piedecuesta | town | 6.9875 | -73.0504 |
 | Piedras | town | 4.5430 | -74.8789 |
@@ -797,14 +798,14 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Puerto Leguízamo | town | -0.1950 | -74.7807 |
 | Puerto Libertador | town | 7.8900 | -75.6696 |
 | Puerto Lleras | town | 3.2697 | -73.3756 |
-| Puerto Lopez | town | 4.0876 | -72.9596 |
+| Puerto Lopez | town | 4.0879 | -72.9599 |
 | Puerto López | town | 4.0850 | -72.9585 |
 | Puerto Nare | town | 6.1877 | -74.5829 |
 | Puerto Nariño | town | -3.7799 | -70.3640 |
-| Puerto Nariño | town | -3.7789 | -70.3646 |
+| Puerto Nariño | town | -3.7799 | -70.3637 |
 | Puerto Parra | town | 6.6515 | -74.0564 |
-| Puerto Páez | town | 6.2136 | -67.4547 |
 | Puerto Páez | town | 6.2161 | -67.4499 |
+| Puerto Páez | town | 6.2179 | -67.4501 |
 | Puerto Rico | town | 1.9094 | -75.1531 |
 | Puerto Rico | town | 2.9402 | -73.2051 |
 | Puerto Rondón | town | 6.2777 | -71.1000 |
@@ -854,7 +855,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Sabanalarga | town | 10.6307 | -74.9209 |
 | Sabaneta | town | 6.1515 | -75.6154 |
 | Saboyá | town | 5.6970 | -73.7657 |
-| Saco | town | 10.8049 | -75.0847 |
+| Saco | town | 10.8044 | -75.0846 |
 | Sahagún | town | 8.9473 | -75.4435 |
 | Saladoblanco | town | 1.9936 | -76.0446 |
 | Salahonda (Francisco Pizarro) | town | 2.0399 | -78.6581 |
@@ -868,21 +869,21 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Samaniego | town | 1.3390 | -77.5934 |
 | Samaná | town | 5.4128 | -74.9920 |
 | Sampués | town | 9.1846 | -75.3802 |
+| San Agustín | town | 1.8795 | -76.2681 |
 | San Agustín | town | 1.8821 | -76.2729 |
-| San Agustín | town | 1.8830 | -76.2724 |
 | San Alberto | town | 7.7611 | -73.3933 |
-| San Andres | town | 3.0484 | -75.0151 |
+| San Andres | town | 3.0481 | -75.0156 |
 | San Andrés | town | 6.8101 | -72.8506 |
 | San Andrés de Cuerquia | town | 6.9149 | -75.6764 |
 | San Andrés de Sotavento | town | 9.1458 | -75.5091 |
 | San Antonio | town | 3.9142 | -75.4794 |
 | San Antonio de Palmito | town | 9.3318 | -75.5423 |
 | San Antonio de Pescado | town | 2.0709 | -75.6836 |
-| San Antonio de Pescado | town | 2.0718 | -75.6829 |
+| San Antonio de Pescado | town | 2.0720 | -75.6827 |
 | San Antonio del Estrecho | town | -2.4503 | -72.6685 |
 | San Antonio del Tequendama | town | 4.6161 | -74.3517 |
 | San Benito | town | 6.1253 | -73.5097 |
-| San Benito | town | 6.1267 | -73.5092 |
+| San Benito | town | 6.1268 | -73.5092 |
 | San Benito Abad | town | 8.9294 | -75.0269 |
 | San Bernardo | town | 1.5159 | -77.0458 |
 | San Bernardo | town | 4.1783 | -74.4223 |
@@ -904,7 +905,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | San Francisco | town | 1.1749 | -76.8789 |
 | San Francisco | town | 4.9749 | -74.2896 |
 | San Francisco | town | 5.9649 | -75.1022 |
-| San Francisco del Rayo | town | 8.1215 | -75.7596 |
+| San Francisco del Rayo | town | 8.1215 | -75.7597 |
 | San Gil | town | 6.5553 | -73.1312 |
 | San Jacinto | town | 9.8296 | -75.1219 |
 | San Jacinto del Cauca | town | 8.2525 | -74.7178 |
@@ -914,7 +915,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | San José | town | 5.0805 | -75.7923 |
 | San José de la Montaña | town | 6.8510 | -75.6826 |
 | San José de Miranda | town | 6.6584 | -72.7335 |
-| San José de Miranda | town | 6.6589 | -72.7332 |
+| San José de Miranda | town | 6.6586 | -72.7333 |
 | San José de Pare | town | 6.0176 | -73.5478 |
 | San José de Telembí | town | 1.6968 | -78.2451 |
 | San José del Fragua | town | 1.3314 | -75.9728 |
@@ -931,19 +932,19 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | San Luis de Gaceno | town | 4.8206 | -73.1679 |
 | San Luis de Palenque | town | 5.4220 | -71.7314 |
 | San Luis Robles | town | 1.6843 | -78.6867 |
-| San Marcos | town | 1.7416 | -75.9650 |
+| San Marcos | town | 1.7420 | -75.9649 |
 | San Martín | town | 3.6944 | -73.6953 |
 | San Martín | town | 8.0019 | -73.5122 |
 | San Martín de Loba | town | 8.9370 | -74.0384 |
 | San Mateo | town | 6.4018 | -72.5560 |
-| San Miguel | town | 6.5753 | -72.6442 |
+| San Miguel | town | 6.5756 | -72.6443 |
 | San Miguel | town | 6.5759 | -72.6456 |
 | San Miguel de Sema | town | 5.5190 | -73.7230 |
 | San Onofre | town | 9.7386 | -75.5234 |
 | San Pablo | town | 1.6684 | -77.0110 |
-| San Pablo | town | 1.6700 | -77.0132 |
+| San Pablo | town | 1.6699 | -77.0125 |
 | San Pablo | town | 7.4772 | -73.9235 |
-| San Pablo | town | 8.5533 | -73.2370 |
+| San Pablo | town | 8.5538 | -73.2374 |
 | San Pablo de Borbur | town | 5.6517 | -74.0697 |
 | San Pedro | town | 3.9956 | -76.2280 |
 | San Pedro | town | 9.3962 | -75.0639 |
@@ -952,7 +953,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | San Pedro de Urabá | town | 8.2779 | -76.3831 |
 | San Pelayo | town | 8.9572 | -75.8375 |
 | San Rafael | town | 6.2955 | -75.0280 |
-| San Rafael de Guanapalo | town | 5.3576 | -71.8115 |
+| San Rafael de Guanapalo | town | 5.3575 | -71.8116 |
 | San Rafael de Lebrija | town | 7.6074 | -73.5764 |
 | San Rafael del Caraparaná | town | -1.6868 | -73.2385 |
 | San Roque | town | 6.4851 | -75.0195 |
@@ -969,7 +970,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Santa Bárbara | town | 6.9898 | -72.9075 |
 | Santa Bárbara (Iscuandé) | town | 2.4487 | -77.9797 |
 | Santa Catalina | town | 10.6044 | -75.2880 |
-| Santa Cruz | town | 10.5729 | -75.2134 |
+| Santa Cruz | town | 10.5730 | -75.2129 |
 | Santa Cruz | town | 10.5743 | -75.2143 |
 | Santa Fé de Antioquia | town | 6.5564 | -75.8278 |
 | Santa Helena del Opón | town | 6.3388 | -73.6164 |
@@ -977,7 +978,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Santa Lucía | town | 10.3244 | -74.9611 |
 | Santa María | town | 2.9375 | -75.5867 |
 | Santa María | town | 4.8614 | -73.2619 |
-| Santa Rosa | town | 1.6247 | -77.0676 |
+| Santa Rosa | town | 1.6245 | -77.0673 |
 | Santa Rosa | town | 1.7018 | -76.5726 |
 | Santa Rosa de Cabal | town | 4.8651 | -75.6212 |
 | Santa Rosa de Lima | town | 10.4459 | -75.3695 |
@@ -985,7 +986,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Santa Rosa de Viterbo | town | 5.8745 | -72.9824 |
 | Santa Rosalía | town | 5.1413 | -70.8574 |
 | Santa Sofía | town | 5.7136 | -73.6031 |
-| Santa Teresita | town | 9.2482 | -74.4751 |
+| Santa Teresita | town | 9.2480 | -74.4749 |
 | Santana | town | 6.0575 | -73.4822 |
 | Santander de Quilichao | town | 3.0076 | -76.4857 |
 | Santiago | town | 1.1468 | -77.0025 |
@@ -995,7 +996,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Santo Tomás | town | 10.7602 | -74.7562 |
 | Santuario | town | 5.0732 | -75.9625 |
 | Sapuyes | town | 1.0377 | -77.6209 |
-| Saravena | town | 6.9563 | -71.8745 |
+| Saravena | town | 6.9529 | -71.8774 |
 | Saravena | town | 6.9565 | -71.8755 |
 | Sardinata | town | 8.0841 | -72.8001 |
 | Sasaima | town | 4.9646 | -74.4331 |
@@ -1008,12 +1009,12 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Sibaté | town | 4.4916 | -74.2594 |
 | Sibundoy | town | 1.2054 | -76.9160 |
 | Silos | town | 7.2054 | -72.7565 |
-| Silvania | town | 2.2988 | -75.5080 |
+| Silvania | town | 2.2986 | -75.5079 |
 | Silvania | town | 4.4048 | -74.3872 |
 | Silvia | town | 2.6115 | -76.3784 |
 | Simacota | town | 6.4435 | -73.3374 |
 | Simijaca | town | 5.5024 | -73.8522 |
-| Simijaca Centro | town | 5.5073 | -73.8522 |
+| Simijaca Centro | town | 5.5059 | -73.8518 |
 | Simití | town | 7.9552 | -73.9449 |
 | Sincé | town | 9.2440 | -75.1474 |
 | Sitionuevo | town | 10.7770 | -74.7206 |
@@ -1033,7 +1034,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Soracá | town | 5.5011 | -73.3329 |
 | Sotaquirá | town | 5.7655 | -73.2478 |
 | Sotomayor (Los Andes) | town | 1.4933 | -77.5211 |
-| Suaita | town | 6.1025 | -73.4422 |
+| Suaita | town | 6.1028 | -73.4417 |
 | Suaita | town | 6.1033 | -73.4402 |
 | Suan | town | 10.3335 | -74.8802 |
 | Suaza | town | 1.9773 | -75.7946 |
@@ -1055,7 +1056,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Sácama | town | 6.0989 | -72.2488 |
 | Sáchica | town | 5.5845 | -73.5428 |
 | Tabatinga | town | -4.2327 | -69.9263 |
-| Tabatinga | town | -4.2275 | -69.9292 |
+| Tabatinga | town | -4.2301 | -69.9290 |
 | Tabio | town | 4.9164 | -74.0991 |
 | Tacamocho | town | 9.4779 | -74.8010 |
 | Tadó | town | 5.2634 | -76.5621 |
@@ -1064,7 +1065,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Taminango | town | 1.5696 | -77.2773 |
 | Tangua | town | 1.0944 | -77.3948 |
 | Taraira | town | -0.5630 | -69.6341 |
-| Tarapacá | town | -2.8916 | -69.7421 |
+| Tarapacá | town | -2.8917 | -69.7423 |
 | Tarapacá | town | -2.8913 | -69.7416 |
 | Tarazá | town | 7.5805 | -75.3999 |
 | Tarqui | town | 2.1137 | -75.8252 |
@@ -1087,7 +1088,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Tierra Bomba | town | 10.3802 | -75.5753 |
 | Tierradentro | town | 7.8144 | -75.8794 |
 | Timaná | town | 1.9739 | -75.9319 |
-| Timaná | town | 1.9746 | -75.9315 |
+| Timaná | town | 1.9745 | -75.9321 |
 | Timba | town | 3.1151 | -76.6265 |
 | Timbiquí | town | 2.7705 | -77.6643 |
 | Timbío | town | 2.3528 | -76.6830 |
@@ -1107,7 +1108,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Toribío | town | 2.9555 | -76.2687 |
 | Tota | town | 5.5610 | -72.9859 |
 | Totoró | town | 2.5109 | -76.4012 |
-| Tres Esquinas | town | 2.3135 | -75.5033 |
+| Tres Esquinas | town | 2.3133 | -75.5045 |
 | Trinidad | town | 5.4068 | -71.6624 |
 | Tubará | town | 10.8741 | -74.9779 |
 | Tuchín | town | 9.1865 | -75.5551 |
@@ -1115,7 +1116,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Tununguá | town | 5.7300 | -73.9330 |
 | Turbaco | town | 10.3306 | -75.4127 |
 | Turbaná | town | 10.2724 | -75.4432 |
-| Turmequé | town | 5.3231 | -73.4931 |
+| Turmequé | town | 5.3231 | -73.4914 |
 | Turmequé | town | 5.3241 | -73.4906 |
 | Tuta | town | 5.6902 | -73.2277 |
 | Támara | town | 5.8296 | -72.1640 |
@@ -1146,14 +1147,14 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Ventaquemada | town | 5.3666 | -73.5216 |
 | vereda pueblo nuevo | town | 3.4239 | -76.6262 |
 | Vergara | town | 5.1184 | -74.3452 |
-| Versalles | town | 4.5748 | -76.1984 |
+| Versalles | town | 4.5735 | -76.1981 |
 | Vetas | town | 7.3097 | -72.8711 |
 | Vianí | town | 4.8743 | -74.5624 |
 | Victoria | town | 5.3168 | -74.9120 |
 | Vigía del Fuerte | town | 6.5896 | -76.8962 |
 | Vijes | town | 3.7004 | -76.4429 |
 | Villa Caro | town | 7.9139 | -72.9725 |
-| Villa Carola | town | 4.8373 | -72.9570 |
+| Villa Carola | town | 4.8375 | -72.9569 |
 | Villa de Leyva | town | 5.6338 | -73.5240 |
 | Villa del Rosario | town | 7.8319 | -72.4717 |
 | Villa Rica | town | 3.1765 | -76.4638 |
@@ -1165,7 +1166,7 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Villanueva | town | 6.6712 | -73.1754 |
 | Villanueva | town | 10.4444 | -75.2730 |
 | Villanueva | town | 10.6047 | -72.9820 |
-| Villapinzón | town | 5.2153 | -73.5977 |
+| Villapinzón | town | 5.2166 | -73.5962 |
 | Villapinzón | town | 5.2191 | -73.5919 |
 | Villarrica | town | 3.9355 | -74.6003 |
 | Villeta | town | 5.0113 | -74.4702 |
@@ -1183,15 +1184,15 @@ The cities and towns this repository names — **77 cities**, **1,099 towns** an
 | Yondó | town | 7.0044 | -73.9114 |
 | Yumbo | town | 3.5835 | -76.4952 |
 | Zambrano | town | 9.7415 | -74.8178 |
+| Zapatoca | town | 6.8145 | -73.2686 |
 | Zapatoca | town | 6.8167 | -73.2686 |
-| Zapatoca | town | 6.8167 | -73.2692 |
 | Zaragoza | town | 7.4925 | -74.8682 |
 | Zarzal | town | 4.3939 | -76.0707 |
 | Zetaquira | town | 5.2819 | -73.1678 |
 | Zipacón | town | 4.7606 | -74.3803 |
 | Zipaquirá | town | 5.0235 | -74.0040 |
-| Zulia | town | 5.6151 | -74.0447 |
-| Zuluaga | town | 2.2513 | -75.5254 |
+| Zulia | town | 5.6151 | -74.0446 |
+| Zuluaga | town | 2.2516 | -75.5262 |
 | Ábrego | town | 8.0819 | -73.2209 |
 | Íquira | town | 2.6499 | -75.6352 |
 | Útica | town | 5.1879 | -74.4815 |
